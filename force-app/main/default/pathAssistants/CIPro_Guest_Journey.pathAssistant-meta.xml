@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathAssistant xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <entityName>Lead</entityName>
+    <fieldName>CIPro_Guest_Stage__c</fieldName>
+    <masterLabel>CIPro Guest Journey</masterLabel>
+    <pathAssistantSteps>
+        <fieldNames>CIPro_Follow_Up__c</fieldNames>
+        <info>&lt;p&gt;Follow up on the membership application and outstanding requirements.&lt;/p&gt;</info>
+        <picklistValueName>Application Pending</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>CIPro_Attended__c</fieldNames>
+        <info>&lt;p&gt;Thank the guest and provide the membership information package.&lt;/p&gt;</info>
+        <picklistValueName>Attended</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Description</fieldNames>
+        <info>&lt;p&gt;Document why the guest decided not to proceed.&lt;/p&gt;</info>
+        <picklistValueName>Closed</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>CIPro_Follow_Up__c</fieldNames>
+        <info>&lt;p&gt;Confirm interest and invite the guest to an upcoming meeting.&lt;/p&gt;</info>
+        <picklistValueName>Contacted</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>CIPro_Joined__c</fieldNames>
+        <info>&lt;p&gt;Confirm membership and initiate onboarding.&lt;/p&gt;</info>
+        <picklistValueName>Joined</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Email</fieldNames>
+        <fieldNames>CIPro_Referral__c</fieldNames>
+        <fieldNames>Name</fieldNames>
+        <info>&lt;p&gt;Review the inquiry and respond within 24 hours.&lt;/p&gt;</info>
+        <picklistValueName>New Inquiry</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>CIPro_Visit__c</fieldNames>
+        <info>&lt;p&gt;Confirm attendance and provide meeting details.&lt;/p&gt;</info>
+        <picklistValueName>Visit Scheduled</picklistValueName>
+    </pathAssistantSteps>
+    <recordTypeName>__MASTER__</recordTypeName>
+</PathAssistant>

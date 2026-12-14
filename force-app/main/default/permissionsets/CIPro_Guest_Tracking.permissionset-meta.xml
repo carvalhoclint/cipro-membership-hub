@@ -1,0 +1,10 @@
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+<fieldPermissions><editable>true</editable><field>Lead.CIPro_Guest_Stage__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Lead.CIPro_Referral__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Lead.CIPro_Visit__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Lead.CIPro_Attended__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Lead.CIPro_Follow_Up__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Lead.CIPro_Joined__c</field><readable>true</readable></fieldPermissions>
+<label>CIPro Guest Tracking</label>
+<objectPermissions><allowCreate>false</allowCreate><allowDelete>false</allowDelete><allowEdit>true</allowEdit><allowRead>true</allowRead><modifyAllRecords>false</modifyAllRecords><object>Lead</object><viewAllRecords>false</viewAllRecords></objectPermissions>
+</PermissionSet>

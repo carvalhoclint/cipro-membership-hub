@@ -1,0 +1,5 @@
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+<fullName>CIPro_Joined__c</fullName>
+<label>CIPro Membership Start</label>
+<type>Date</type>
+</CustomField>
