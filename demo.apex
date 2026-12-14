@@ -1,0 +1,11 @@
+Messaging.InboundEmail m = new Messaging.InboundEmail();
+m.subject = '[CIPro TEST] Contact Us message for Toastmasters CIPro Club';
+m.plainTextBody = 'Name: Sam Example\nEmail: sam@example.org\nTest consent: Yes\nMessage: Can I attend as an observer?';
+Messaging.InboundEnvelope env = new Messaging.InboundEnvelope();
+env.fromAddress = UserInfo.getUserEmail();
+CIProIntake handler = new CIProIntake();
+System.assert(handler.handleInboundEmail(m,env).success);
+System.assert(handler.handleInboundEmail(m,env).success);
+Lead guest = [SELECT Id FROM Lead WHERE CIPro_Key__c='sam@example.org'];
+System.assertEquals(1,[SELECT count() FROM Task WHERE WhoId=:guest.Id AND Subject='Review CIPro guest inquiry']);
+System.debug('PASS. Open Lead '+guest.Id);

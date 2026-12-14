@@ -1,0 +1,4 @@
+Name: Sam Example
+Email: sam@example.org
+Test consent: Yes
+Message: Can I attend as an observer?

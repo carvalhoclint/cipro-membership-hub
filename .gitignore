@@ -1,0 +1,4 @@
+.sf/
+.sfdx/
+.env
+node_modules/
